@@ -41,21 +41,4 @@ A curated collection of AI and Claude-related links extracted from conversations
 | 16 | [100 Hours of Trial & Error with AI](https://www.linkedin.com/posts/sairam-sundaresan_after-100-hours-of-trial-error-and-breakdowns-activity-7385996963961298944-ybI_) | Lessons from 100+ hours building with AI |
 | 17 | [Notebook Lawyer](https://avc.xyz/notebook-lawyer) | AI-powered legal notebook tool |
 
-## ChatGPT
-
-| # | Link | Description |
-|---|------|-------------|
-| 18 | [ChatGPT Due Diligence GPT](https://chatgpt.com/g/g-p-6960093c7cdc8191a0aea901f8e83c89-due-diligences/project) | Custom GPT for due diligence |
-| 19 | [ChatGPT Shared Chat 1](https://chatgpt.com/share/69650f5d-eafc-8004-b903-b2a202bf9187) | Shared ChatGPT conversation |
-| 20 | [ChatGPT Shared Chat 2](https://chatgpt.com/share/69a4442c-15f0-8004-b1fb-2a5e7e66ad6d) | Shared ChatGPT conversation |
-
-## AI Workflows & Bots
-
-| # | Link | Description |
-|---|------|-------------|
-| 21 | [Portfolio Scoping Bot](https://t.me/Portfolio_Scoping_Bot) | Telegram bot for portfolio scoping |
-| 22 | [Official Move to AI Workflows](https://www.linkedin.com/posts/michele-nieberding_as-many-of-you-know-ive-made-the-official-activity-7433186676081934336-IOBS) | Transitioning to AI-first workflows |
-
----
-
 *Extracted and curated from conversation archives.*
